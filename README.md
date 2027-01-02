@@ -1,7 +1,32 @@
-# OMEGA TITAN v32007.0
+# OMEGA TITAN v32007 — Performance Tracker
 
-> Autonomous agent swarm — MCP governance, x402 commerce, SLM V3.3, Hermes, Supabase
+A Python package workspace for FractalMesh performance-tracking tooling.
 
-**Owner**: Sam Hiotis | IronVision Nexus | ABN 56 628 117 363 | 0482 698 333
-**Current product information:** [Sovereign Node Blueprint – A$97 AUD, buyer compatibility and delivery](https://github.com/samhiotisiddn-jpg/automation-quick-wins/blob/main/BLUEPRINT-COMPATIBILITY.md). This is a distinct digital guide, not payment for the autonomous swarm or a deployment.
-**Project status:** Historical project reference; current operational availability not independently verified.
+## Project layout
+
+- `perf_tracker/` — installable Python package.
+- `tracker/` — tracker-related application code.
+- `tests/` — test sources.
+- `scripts/` — helper scripts.
+- `docs/` — project documentation.
+- `pyproject.toml` — package metadata.
+
+## Requirements and setup
+
+The package metadata declares Python 3.10 or later and no mandatory runtime dependencies.
+
+```bash
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -e .
+```
+
+Review the test files and scripts before selecting a test or execution command; the package manifest does not declare a test runner.
+
+## Integration boundaries
+
+The repository description references MCP governance, x402 commerce, SLM and Hermes concepts. Their presence in project descriptions is not proof of live payment rails or connected services. Keep credentials out of Git and do not publish private contact details or payment links in source documentation.
+
+## Status
+
+Treat this as a source repository until its tests, runtime dependencies, service endpoints and deployment target have been independently verified.
